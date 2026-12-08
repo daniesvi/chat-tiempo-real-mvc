@@ -1,0 +1,4 @@
+{"name":"chat-frontend","private":true,"type":"module",
+"scripts":{"dev":"vite --host localhost --port 5173 --strictPort","build":"vite build"},
+"dependencies":{"react":"^19","react-dom":"^19","socket.io-client":"^4"},
+"devDependencies":{"@tailwindcss/vite":"^4","@vitejs/plugin-react":"^5","tailwindcss":"^4","vite":"^7"}}
